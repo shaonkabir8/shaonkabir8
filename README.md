@@ -120,45 +120,6 @@ root@shaonkabir8:~$ cat ~/engineering_philosophy.md
   <img src="https://skillicons.dev/icons?i=linux,git,github,bash,docker,kubernetes,nginx,nodejs,typescript,javascript,react,nextjs,python,rust,postgresql,mongodb,redis,aws&perline=9" alt="toolbox"/>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00FF41,100:000000&height=2&section=header" width="100%"/>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1200&pause=100000&color=00FF41&center=true&vCenter=true&width=600&height=40&lines=%E2%94%80%E2%94%80+%F0%9F%93%8A+~%2Fgithub_stats.sh+%E2%94%80%E2%94%80" alt="stats"/>
-</div>
-
-```console
-root@shaonkabir8:~$ ./github_stats.sh --live
-
-  SYSTEM STATUS: ONLINE ✔
-```
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shaonkabir8/shaonkabir8/cards/summary-dark.svg">
-  <img src="https://raw.githubusercontent.com/shaonkabir8/shaonkabir8/cards/summary-light.svg" width="450" alt="GitHub stats">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shaonkabir8/shaonkabir8/cards/languages-dark.svg">
-  <img src="https://raw.githubusercontent.com/shaonkabir8/shaonkabir8/cards/languages-light.svg" width="350" alt="Most used languages">
-</picture>
-</p>
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shaonkabir8/shaonkabir8/cards/contributions-dark.svg">
-  <img src="https://raw.githubusercontent.com/shaonkabir8/shaonkabir8/cards/contributions-light.svg" width="450" alt="Notable contributions">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shaonkabir8/shaonkabir8/cards/weekly-dark.svg">
-  <img src="https://raw.githubusercontent.com/shaonkabir8/shaonkabir8/cards/weekly-light.svg" width="350" alt="Weekly rhythm">
-</picture>
-</p>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shaonkabir8/shaonkabir8/snake/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/shaonkabir8/shaonkabir8/snake/snake.svg" alt="Contribution snake">
-</picture>
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00FF41,100:000000&height=2&section=header" width="100%"/>
 
